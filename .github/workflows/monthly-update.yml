@@ -30,13 +30,15 @@ jobs:
           python -m pip show six
           kaggle --version
 
+  
       - name: Trigger the Kaggle notebook run
-        # Pull the latest saved notebook and explicitly request GPU T4 x2.
         run: |
           rm -rf krun && mkdir krun
           kaggle kernels pull "$KERNEL" -p krun -m
+          python -c "import json; p='krun/kernel-metadata.json'; d=json.load(open(p)); d.pop('docker_image', None); json.dump(d, open(p,'w'), indent=2)"
           cat krun/kernel-metadata.json
           kaggle kernels push -p krun --accelerator NvidiaTeslaT4
+
 
       - name: Wait for the run to finish
         run: |
