@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 13:19 UTC",
+  "generated_at": "2026-11-29 14:58 UTC",
   "period_label": "Jan 2020 – Oct 2026",
   "reportingMonth": "2026-10",
   "previousMonth": "2026-09",
@@ -8,10 +8,10 @@
   "themeSelection": {
     "method": "upper_quartile_of_historical_review_frequency",
     "thresholds": {
-      "Strength": 1597.5,
-      "Weakness": 1917.0,
+      "Strength": 1601.0,
+      "Weakness": 1730.75,
       "Opportunity": 585.0,
-      "Threat": 862.5
+      "Threat": 736.0
     }
   },
   "meta": {
@@ -100,11 +100,54 @@
     "monthly_reviews_delta_pct": -18.13,
     "monthly_opinions_delta_pct": -25.17
   },
-  "themeCount": 172,
-  "displayedThemeCount": 44,
+  "themeCount": 159,
+  "displayedThemeCount": 42,
   "topics": [
     {
       "id": "o1",
+      "quad": "Opportunity",
+      "name": "Limited Movie Selection",
+      "phrase": "movies, movies, movies",
+      "mentions": 2941,
+      "avgRating": 3.4,
+      "trend": "RISING",
+      "prio": "HIGH",
+      "insight": "Customers request more movie options to enhance their viewing experience. Users complain about a lack of new and diverse movies. Users complain about missing specific movies and limited availability.",
+      "quotes": [
+        [
+          5,
+          "movies shows but need more new movies",
+          "Jun 2026"
+        ],
+        [
+          4,
+          "somehow you don't have some of the movies i want to watch",
+          "May 2025"
+        ],
+        [
+          1,
+          "netflix needs to add more movies there are lots of movies that i had like to watch",
+          "Oct 2022"
+        ],
+        [
+          3,
+          "there's so many unavailable movies",
+          "Jun 2021"
+        ],
+        [
+          2,
+          "wish there is a wider range of movies",
+          "Sep 2022"
+        ],
+        [
+          5,
+          "only a couple of movie's i would like to watch that aren't here",
+          "Mar 2020"
+        ]
+      ]
+    },
+    {
+      "id": "o2",
       "quad": "Opportunity",
       "name": "Original Content",
       "phrase": "more netflix originals, more fresh content",
@@ -147,93 +190,7 @@
       ]
     },
     {
-      "id": "o2",
-      "quad": "Opportunity",
-      "name": "Limited Movie Selection",
-      "phrase": "movies, movies, movies",
-      "mentions": 1591,
-      "avgRating": 3.6,
-      "trend": "RISING",
-      "prio": "HIGH",
-      "insight": "Customers request more movie options to enhance their viewing experience.",
-      "quotes": [
-        [
-          4,
-          "needs more movies, the ones we have now are",
-          "May 2024"
-        ],
-        [
-          4,
-          "i would like to see more movies",
-          "Feb 2020"
-        ],
-        [
-          5,
-          "kindly update movies from time to time, so we can have more choices",
-          "Oct 2020"
-        ],
-        [
-          4,
-          "i feel like more movies can be added",
-          "Jan 2021"
-        ],
-        [
-          2,
-          "please, show us more movies",
-          "Jul 2021"
-        ],
-        [
-          5,
-          "just wish there were more movies",
-          "Dec 2020"
-        ]
-      ]
-    },
-    {
       "id": "o3",
-      "quad": "Opportunity",
-      "name": "Limited Movie Selection (2)",
-      "phrase": "newer, regular",
-      "mentions": 1220,
-      "avgRating": 3.2,
-      "trend": "RISING",
-      "prio": "HIGH",
-      "insight": "Users complain about a lack of new and diverse movies.",
-      "quotes": [
-        [
-          5,
-          "movies shows but need more new movies",
-          "Jun 2026"
-        ],
-        [
-          1,
-          "netflix has old shows and movies",
-          "Feb 2020"
-        ],
-        [
-          3,
-          "there are old movie and new ons",
-          "Nov 2023"
-        ],
-        [
-          1,
-          "there is a very limited selection of movies and tv shows",
-          "Dec 2023"
-        ],
-        [
-          4,
-          "need new movies to match the other carriers...i have seen the same movies over and over",
-          "Nov 2020"
-        ],
-        [
-          3,
-          "here only netflix movies and series",
-          "May 2020"
-        ]
-      ]
-    },
-    {
-      "id": "o4",
       "quad": "Opportunity",
       "name": "More Anime Seasons",
       "phrase": "add more anime, complete the seasons of the animes",
@@ -276,14 +233,14 @@
       ]
     },
     {
-      "id": "o5",
+      "id": "o4",
       "quad": "Opportunity",
       "name": "Regional Content Availability",
       "phrase": "international, series, movies",
       "mentions": 1152,
       "avgRating": 3.4,
       "trend": "FALLING",
-      "prio": "MEDIUM",
+      "prio": "HIGH",
       "insight": "Users request more diverse and regional movie and series options from around the world.",
       "quotes": [
         [
@@ -315,6 +272,49 @@
           4,
           "netflix should also bring some more regional contents",
           "May 2022"
+        ]
+      ]
+    },
+    {
+      "id": "o5",
+      "quad": "Opportunity",
+      "name": "Hindi Dubbing Availability",
+      "phrase": "hindi-dubbed, movies, series",
+      "mentions": 1098,
+      "avgRating": 2.7,
+      "trend": "STABLE",
+      "prio": "MEDIUM",
+      "insight": "Users request more Hindi-dubbed content, especially Hollywood movies and series. Users request increased Tamil-dubbed content and better availability.",
+      "quotes": [
+        [
+          5,
+          "more netflix shows and hollywood movies should want to available in hindi",
+          "Jul 2020"
+        ],
+        [
+          4,
+          "you have to dubbe more shows and movies in hindi netflix is getting popular in india",
+          "May 2021"
+        ],
+        [
+          3,
+          "contents are good but hollywood movies and series are not available in hindi language",
+          "Jun 2020"
+        ],
+        [
+          4,
+          "dear netflix dub more movies and series in hindi please",
+          "Aug 2024"
+        ],
+        [
+          1,
+          "kannada should be included otherwise we don't subscribe netflix anymore",
+          "Mar 2024"
+        ],
+        [
+          1,
+          "netflix does not offer hindi dubbed series mostly",
+          "Mar 2026"
         ]
       ]
     },
@@ -364,43 +364,43 @@
     {
       "id": "o7",
       "quad": "Opportunity",
-      "name": "Hindi Dubbing Availability",
-      "phrase": "hindi-dubbed, movies, series",
-      "mentions": 891,
-      "avgRating": 2.9,
+      "name": "Missing Seasons",
+      "phrase": "missing seasons, incomplete series",
+      "mentions": 858,
+      "avgRating": 3.3,
       "trend": "STABLE",
       "prio": "MEDIUM",
-      "insight": "Users request more Hindi-dubbed content, especially Hollywood movies and series.",
+      "insight": "Users complain that complete seasons of shows and series are unavailable. Users complain about incomplete seasons across various shows.",
       "quotes": [
         [
           4,
-          "please dubbed contents in hindi for india",
-          "Jun 2024"
+          "some shows don't have all the seasons available to watch",
+          "Nov 2020"
+        ],
+        [
+          3,
+          "they never have all the seasons of shows i like to watch wether",
+          "Mar 2020"
+        ],
+        [
+          3,
+          "does not have all the seasons of many shows",
+          "Jun 2020"
+        ],
+        [
+          3,
+          "some of the shows don't even have all of the seasons",
+          "Mar 2020"
         ],
         [
           5,
-          "more netflix shows and hollywood movies should want to available in hindi",
-          "Jul 2020"
+          "wish there were all seasons of some shows not only 1 season and make us look for the other ones online",
+          "Jun 2020"
         ],
         [
           5,
-          "good number of shows and movies are dubbed in hindi",
-          "May 2022"
-        ],
-        [
-          5,
-          "most of the movies and series are not available in hindi please put the hindi language also along with english",
-          "Apr 2020"
-        ],
-        [
-          4,
-          "want more hindi dubbed movies",
-          "May 2021"
-        ],
-        [
-          4,
-          "add maximum hindi dubbed hollywood movies...not available on other channels",
-          "Apr 2020"
+          "the only thing is that sometimes for a series they dont have the full seasons",
+          "Feb 2021"
         ]
       ]
     },
@@ -412,7 +412,7 @@
       "mentions": 723,
       "avgRating": 3.4,
       "trend": "FALLING",
-      "prio": "MEDIUM",
+      "prio": "LOW",
       "insight": "Users request more frequent updates and a wider selection of movies and TV shows.",
       "quotes": [
         [
@@ -536,49 +536,6 @@
     {
       "id": "o11",
       "quad": "Opportunity",
-      "name": "Missing Seasons",
-      "phrase": "missing seasons, incomplete series",
-      "mentions": 663,
-      "avgRating": 3.3,
-      "trend": "STABLE",
-      "prio": "LOW",
-      "insight": "Users complain that complete seasons of shows and series are unavailable.",
-      "quotes": [
-        [
-          4,
-          "some shows don't have all the seasons available to watch",
-          "Nov 2020"
-        ],
-        [
-          2,
-          "most official released seasons of some series are not available",
-          "Jul 2020"
-        ],
-        [
-          3,
-          "good content but all the seasons on certain series aren't there",
-          "Jul 2020"
-        ],
-        [
-          3,
-          "major movies seasons aren't available",
-          "Sep 2026"
-        ],
-        [
-          3,
-          "they never have all the seasons of shows i like to watch wether",
-          "Mar 2020"
-        ],
-        [
-          4,
-          "some series lacks more seasons",
-          "Jun 2020"
-        ]
-      ]
-    },
-    {
-      "id": "o12",
-      "quad": "Opportunity",
       "name": "Remove From Continue Watching",
       "phrase": "remove continue watching items, specific shows availability",
       "mentions": 600,
@@ -624,41 +581,41 @@
       "quad": "Strength",
       "name": "User Interface",
       "phrase": "great app, beautiful app, good apps and easy to use, seamless playback, nice ui, beautiful app on tv, laptop or phone, i liked the older layout, the interface is smooth, the app itself is a good app, the feature to save the videos on sd card is great",
-      "mentions": 7984,
-      "avgRating": 4.3,
+      "mentions": 8484,
+      "avgRating": 4.2,
       "trend": "STABLE",
       "prio": "HIGH",
-      "insight": "Reviews mention user interface.",
+      "insight": "Reviews mention user interface. Clean, intuitive, and easy-to-navigate design praised by customers.",
       "quotes": [
         [
           5,
-          "great app, i use it to watch movies that i like, and honestly it's pretty fun",
-          "Mar 2020"
-        ],
-        [
-          5,
-          "it is the best app ever there is so much to watch i think it is a 5 star app and it is so simple to get in to i'm so happy that they made this app",
-          "Apr 2020"
-        ],
-        [
-          4,
-          "it's a great app with many good video qualities",
-          "May 2022"
-        ],
-        [
-          5,
-          "i love this app it is great and the quality is good lots of movies to watch and the app itself is simple to use",
-          "Aug 2020"
-        ],
-        [
-          5,
-          "this app has many cool features and alot of cool movies and shows they are just making more and more and it is great",
+          "i love this app it is so cool that you can watch some good movies and shows",
           "Sep 2020"
         ],
         [
           5,
-          "it is an amazing app to watch a lottt of movies and serieses i really like it and u recommend it to anyone that is thinking about getting it",
+          "it's an amazing app best movies and series can't complain i love it",
+          "Jan 2023"
+        ],
+        [
+          4,
+          "its a really good app i like how you can watch anything",
           "Jan 2021"
+        ],
+        [
+          5,
+          "it's a very good app my favourite movie",
+          "Dec 2025"
+        ],
+        [
+          5,
+          "this app is excellent, and wonderful i loved watching movie or webseries in this app",
+          "Feb 2024"
+        ],
+        [
+          5,
+          "i love this app .this app is a good platform for entertainment",
+          "Sep 2021"
         ]
       ]
     },
@@ -1095,6 +1052,49 @@
     {
       "id": "t2",
       "quad": "Threat",
+      "name": "High Subscription Costs",
+      "phrase": "too pricey, value proposition, worth the subscription, better options available",
+      "mentions": 4198,
+      "avgRating": 1.8,
+      "trend": "RISING",
+      "prio": "HIGH",
+      "insight": "Customers find the monthly subscription price to be excessively high. Customers find the subscription costs exceed the perceived value.",
+      "quotes": [
+        [
+          1,
+          "subscription is not worth it",
+          "Aug 2020"
+        ],
+        [
+          1,
+          "the subscription is very expensive",
+          "Oct 2025"
+        ],
+        [
+          3,
+          "the subscription prices has skyrocketed, and in my opinion its not worth the purchase every month",
+          "Jul 2022"
+        ],
+        [
+          1,
+          "premium subscription for me, i'm not satisfied of the service",
+          "Apr 2020"
+        ],
+        [
+          4,
+          "the only problem i have is every month subscription",
+          "Mar 2023"
+        ],
+        [
+          5,
+          "its subscription charge is too costly",
+          "Jun 2020"
+        ]
+      ]
+    },
+    {
+      "id": "t3",
+      "quad": "Threat",
       "name": "Subscription Charges",
       "phrase": "sudden got charged, got into my bank account, left billing address, auto debit, need to pay first, can't download, can't access app, can't take subscription, can't recharge, can't use credit card, can't use sim card, can't use play store balance",
       "mentions": 3976,
@@ -1136,7 +1136,7 @@
       ]
     },
     {
-      "id": "t3",
+      "id": "t4",
       "quad": "Threat",
       "name": "Price Hikes",
       "phrase": "price hikes, subscription fees",
@@ -1179,144 +1179,58 @@
       ]
     },
     {
-      "id": "t4",
+      "id": "t5",
       "quad": "Threat",
-      "name": "High Subscription Costs",
-      "phrase": "too pricey, value proposition, worth the subscription, better options available",
-      "mentions": 2551,
-      "avgRating": 2.0,
+      "name": "Subscription Issues",
+      "phrase": "hoops to use app, sign up for free 30-day membership, can't uninstall",
+      "mentions": 2129,
+      "avgRating": 1.6,
       "trend": "RISING",
-      "prio": "HIGH",
-      "insight": "Customers find the monthly subscription price to be excessively high.",
+      "prio": "MEDIUM",
+      "insight": "Users struggle to cancel memberships and face charges after cancellation. Customers complain about high subscription costs and frequent log-out issues despite paying for premium access.",
       "quotes": [
         [
-          3,
-          "monthly subscription is too costly... price is quite hard hitting",
-          "Dec 2024"
+          1,
+          "this app sucks, its impossible to cancel your subscription and u get charged even if u dont want to use it",
+          "Jan 2020"
         ],
         [
-          3,
-          "the subscription prices has skyrocketed, and in my opinion its not worth the purchase every month",
-          "Jul 2022"
+          1,
+          "disgusting app can't even log into an existing account just wants everyone to pay very extremely greedy for money please don't install such a disappointment netflix money grabbing and waste of storage",
+          "Jun 2026"
         ],
         [
-          3,
-          "contents are good but the subscription price is high",
-          "Apr 2021"
+          1,
+          "although i pay 17.99 for my account i can not watch anything because i refuse to purchase another account for 6.99 i'm un-installed this app and canceling my subscription",
+          "Apr 2025"
         ],
         [
           2,
-          "i feel like the subscription is too much expensive",
-          "Nov 2024"
-        ],
-        [
-          5,
-          "its subscription charge is too costly",
-          "Jun 2020"
-        ],
-        [
-          1,
-          "not worth my money for subscription",
+          "now especially with how you can no longer share the app it is not worth it to get a subscription with their service",
           "Mar 2024"
-        ]
-      ]
-    },
-    {
-      "id": "t5",
-      "quad": "Threat",
-      "name": "Expensive Subscription",
-      "phrase": "not worth the purchase, value of subscription, quality option",
-      "mentions": 1739,
-      "avgRating": 1.5,
-      "trend": "RISING",
-      "prio": "MEDIUM",
-      "insight": "Customers find the subscription costs exceed the perceived value.",
-      "quotes": [
+        ],
         [
-          1,
-          "subscription is not worth it",
-          "Aug 2020"
+          2,
+          "not best pleased to have paid for a subscription and then to get what i paid for i have to use this really poor app",
+          "Nov 2021"
         ],
         [
           1,
-          "cancelling the subscription, it's too expensive anyways, not enough value for money",
-          "Nov 2023"
-        ],
-        [
-          1,
-          "the subscription cost is too high compared to the value offered",
-          "Mar 2026"
-        ],
-        [
-          1,
-          "it's poor service about subscription",
-          "Feb 2024"
-        ],
-        [
-          1,
-          "waste of subscription period and money",
-          "Nov 2024"
-        ],
-        [
-          3,
-          "there is no real value in buying a subscription",
-          "Jan 2026"
+          "the wrost app ever beacus ther have only sign up and login i click on login a option appear get started from low price is 149 ruppes than i click on login again appear 149 ruppes i hate this app beacause we can not see any films and web series first buy subscription and subscription price is too much i recommend go watch amazon prime netflix is too wrost",
+          "Apr 2022"
         ]
       ]
     },
     {
       "id": "t6",
       "quad": "Threat",
-      "name": "Subscription Issues",
-      "phrase": "hoops to use app, sign up for free 30-day membership, can't uninstall",
-      "mentions": 1155,
-      "avgRating": 1.4,
-      "trend": "RISING",
-      "prio": "MEDIUM",
-      "insight": "Users struggle to cancel memberships and face charges after cancellation.",
-      "quotes": [
-        [
-          4,
-          "this app worked really great first month then i got a non refundable account now i can't even uninstall it nor i can log in to my new account",
-          "Apr 2020"
-        ],
-        [
-          1,
-          "just canceled the membership and uninstalling the app. money hungry trash",
-          "Nov 2024"
-        ],
-        [
-          1,
-          "the one thing that frustrates me with this app is that i am unable to cancel my membership when i don't use it anymore",
-          "Nov 2025"
-        ],
-        [
-          1,
-          "can't even travel with out this horrible app locking me out of the account i pay for absolute garbage",
-          "Apr 2025"
-        ],
-        [
-          1,
-          "we apparently all need to be in the same house hold now, to use the app, there no reason to keep the subscription, expect the main account holder to cancel shortly",
-          "Feb 2024"
-        ],
-        [
-          1,
-          "i'm paying a subscription for a useless app which i cannot use!",
-          "Feb 2024"
-        ]
-      ]
-    },
-    {
-      "id": "t7",
-      "quad": "Threat",
       "name": "Price Increases",
       "phrase": "expensive, overpriced, pricing change",
-      "mentions": 1056,
+      "mentions": 1531,
       "avgRating": 1.9,
       "trend": "STABLE",
       "prio": "MEDIUM",
-      "insight": "Customers complain about prices rising too frequently and becoming unreasonably high.",
+      "insight": "Customers complain about prices rising too frequently and becoming unreasonably high. Users complain about rising costs without additional features.",
       "quotes": [
         [
           3,
@@ -1324,84 +1238,41 @@
           "Aug 2022"
         ],
         [
-          1,
-          "prices are too high compared to other competitors",
-          "Nov 2020"
-        ],
-        [
           4,
           "they're getting a bit greedy with increasing the price all the time",
           "Sep 2026"
         ],
         [
-          5,
-          "prices are getting too much",
-          "Jan 2022"
+          2,
+          "some reason they keep rising the price",
+          "Feb 2022"
         ],
         [
           1,
-          "constantly increasing prices while constantly giving u less",
-          "Jun 2023"
+          "they need to stop increasing the price",
+          "Feb 2025"
         ],
         [
-          3,
-          "price is high and always rising!",
-          "Oct 2026"
+          1,
+          "only other problem is that you keep raising the prices ever couple months it seems like",
+          "Jan 2021"
+        ],
+        [
+          1,
+          "this incremental price gouging is unacceptable and there are plenty of other options available for less cost",
+          "Nov 2020"
         ]
       ]
     },
     {
-      "id": "t8",
-      "quad": "Threat",
-      "name": "Subscription Issues (2)",
-      "phrase": "mirroring, casting, mobile subscription, app removal, app functionality",
-      "mentions": 996,
-      "avgRating": 1.8,
-      "trend": "STABLE",
-      "prio": "LOW",
-      "insight": "Customers complain about high subscription costs and frequent log-out issues despite paying for premium access.",
-      "quotes": [
-        [
-          1,
-          "very useless app total waste of funds as i can't even watch downloaded movie even after monthly subscription",
-          "Dec 2023"
-        ],
-        [
-          1,
-          "very worst app it's subscription cost is too high i can't afford it they should learn something from hotstar and amazon prime video about the subscription plan",
-          "Sep 2021"
-        ],
-        [
-          3,
-          "really good app the only issue i can find is that i am paying 12.99 a month and can't watch my favourite programmes or films",
-          "May 2024"
-        ],
-        [
-          1,
-          "the app is not worth the money, i paid to watch the movie and series i like",
-          "Apr 2020"
-        ],
-        [
-          1,
-          "another useless video streaming app that refuses to let the people that pay for the companies very existence, be able to mirror or cast",
-          "Oct 2020"
-        ],
-        [
-          1,
-          "bad app u have to pay to watch shows and movies",
-          "Jan 2025"
-        ]
-      ]
-    },
-    {
-      "id": "t9",
+      "id": "t7",
       "quad": "Threat",
       "name": "Account Sharing Issues",
       "phrase": "multiple subscriptions, shared accounts, family plans, subscription deals",
       "mentions": 983,
       "avgRating": 1.8,
       "trend": "RISING",
-      "prio": "LOW",
+      "prio": "MEDIUM",
       "insight": "Users struggle to share subscriptions within families due to policy changes and account restrictions.",
       "quotes": [
         [
@@ -1437,7 +1308,7 @@
       ]
     },
     {
-      "id": "t10",
+      "id": "t8",
       "quad": "Threat",
       "name": "App Quality Decline",
       "phrase": "app, bugs, glitches, problems, uninstall",
@@ -1480,15 +1351,101 @@
       ]
     },
     {
+      "id": "t9",
+      "quad": "Threat",
+      "name": "Poor Customer Service",
+      "phrase": "support, refund, charged amount, complaints, response time",
+      "mentions": 825,
+      "avgRating": 1.3,
+      "trend": "STABLE",
+      "prio": "LOW",
+      "insight": "Multiple customers report unsatisfactory service and lack of refunds.",
+      "quotes": [
+        [
+          1,
+          "the customer care services is very poor.and my money is cut .i want my money back",
+          "Jan 2024"
+        ],
+        [
+          1,
+          "customer service is waste of time money",
+          "May 2024"
+        ],
+        [
+          1,
+          "they took highest charges give 0 service",
+          "Jun 2024"
+        ],
+        [
+          2,
+          "customer service is really bad.even subscription they took money",
+          "Jan 2021"
+        ],
+        [
+          1,
+          "money debited twice ... no refund given .... pathetic customer service",
+          "Jan 2025"
+        ],
+        [
+          1,
+          "i already paid and customer service is worst",
+          "Apr 2026"
+        ]
+      ]
+    },
+    {
+      "id": "t10",
+      "quad": "Threat",
+      "name": "Wasted Money And Time",
+      "phrase": "wastage-of-time-and-money, wasted-my-money, no-good-reason",
+      "mentions": 736,
+      "avgRating": 1.4,
+      "trend": "RISING",
+      "prio": "LOW",
+      "insight": "Customers complain about spending money and time on products or services that offer no value.",
+      "quotes": [
+        [
+          1,
+          "my money and time both are wasted",
+          "Aug 2023"
+        ],
+        [
+          1,
+          "i waste my money for nothing",
+          "Aug 2023"
+        ],
+        [
+          1,
+          "becoming a waste of money",
+          "Apr 2026"
+        ],
+        [
+          1,
+          "waste of time and waste of money",
+          "Feb 2026"
+        ],
+        [
+          1,
+          "wasted my money for no good reason",
+          "Oct 2026"
+        ],
+        [
+          1,
+          "wastage of my time and money",
+          "Nov 2021"
+        ]
+      ]
+    },
+    {
       "id": "w1",
       "quad": "Weakness",
       "name": "App Bugs And Glitches",
       "phrase": "netflix screen, bug, technical problem",
-      "mentions": 13635,
+      "mentions": 15619,
       "avgRating": 1.8,
       "trend": "RISING",
       "prio": "HIGH",
-      "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them.",
+      "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them. Users frequently report encountering errors and issues that disrupt the app's functionality.",
       "quotes": [
         [
           2,
@@ -1501,24 +1458,24 @@
           "May 2022"
         ],
         [
-          3,
-          "netflix please fix the issue on this app",
-          "Jan 2021"
-        ],
-        [
-          3,
-          "always loved netflix app up untill recently, there's bug fixes that need to be done... even after all maintenance such as clearing app settings, clearing all cache and data, allowing all permissions , uninstalling and reinstalling, rebooting the phone",
-          "Nov 2020"
-        ],
-        [
           1,
           "netflix you need to fix your app",
           "Dec 2023"
         ],
         [
-          1,
-          "there's a glitch or issue in netflix app",
+          2,
+          "it's the issue of netflix app",
           "Jun 2022"
+        ],
+        [
+          1,
+          "the problem is only with netflix app",
+          "Jun 2022"
+        ],
+        [
+          3,
+          "i'm recently facing an issue with netflix in my phone",
+          "Nov 2021"
         ]
       ]
     },
@@ -1611,6 +1568,49 @@
     {
       "id": "w4",
       "quad": "Weakness",
+      "name": "Login Issues",
+      "phrase": "can't sign in, invalid email password, account unavailable",
+      "mentions": 5361,
+      "avgRating": 1.5,
+      "trend": "RISING",
+      "prio": "HIGH",
+      "insight": "Customers struggle to sign in or create accounts, often receiving error messages. Users repeatedly face problems logging into the app, getting kicked off, or being prompted to sign in.",
+      "quotes": [
+        [
+          1,
+          "this app is not letting me in to my account its being shity",
+          "Mar 2024"
+        ],
+        [
+          1,
+          "it's doesn't work or signing in.it so annoying",
+          "Aug 2020"
+        ],
+        [
+          1,
+          "my problem with this app is that i can't login into my account, continue telling me incorrect password, ve tried all the option given to me but to no avail",
+          "Mar 2024"
+        ],
+        [
+          1,
+          "i tried a lot to sign in to my account",
+          "Apr 2020"
+        ],
+        [
+          1,
+          "the app wont let me sign into my account",
+          "Nov 2020"
+        ],
+        [
+          1,
+          "i have used this app for only 6-8 days and it does not let me sign in now",
+          "Feb 2020"
+        ]
+      ]
+    },
+    {
+      "id": "w5",
+      "quad": "Weakness",
       "name": "App Crashes On Video Playback",
       "phrase": "not opening, crashing, video not playing",
       "mentions": 5342,
@@ -1652,7 +1652,7 @@
       ]
     },
     {
-      "id": "w5",
+      "id": "w6",
       "quad": "Weakness",
       "name": "App Instability",
       "phrase": "doesn't work, refuses downloading, won't load, black screen, freezes, crashes",
@@ -1691,49 +1691,6 @@
           2,
           "app is great but only when it works, when it doesn't it crashes and freezes and sometimes flat out doesn't work",
           "Dec 2021"
-        ]
-      ]
-    },
-    {
-      "id": "w6",
-      "quad": "Weakness",
-      "name": "Login Issues",
-      "phrase": "can't sign in, invalid email password, account unavailable",
-      "mentions": 3024,
-      "avgRating": 1.5,
-      "trend": "STABLE",
-      "prio": "MEDIUM",
-      "insight": "Customers struggle to sign in or create accounts, often receiving error messages.",
-      "quotes": [
-        [
-          1,
-          "can't sign in into my account",
-          "Apr 2021"
-        ],
-        [
-          1,
-          "it's too hard to login it's always says the email is incorrect",
-          "Jun 2025"
-        ],
-        [
-          1,
-          "i can't sign in or create any account",
-          "Jun 2026"
-        ],
-        [
-          3,
-          "i have issues logging into my account and i have trouble trying to use it",
-          "Oct 2025"
-        ],
-        [
-          1,
-          "i have login issues, i can't login into the account",
-          "Apr 2024"
-        ],
-        [
-          2,
-          "i can't sign in to my account with my correct email and password even when i try to recover password with email or phone number it shows \"something went wrong try again later...\"",
-          "Sep 2021"
         ]
       ]
     },
@@ -1783,91 +1740,48 @@
     {
       "id": "w8",
       "quad": "Weakness",
-      "name": "Login Issues (2)",
-      "phrase": "core is this application doesn't work, are you still watching, signs me out when signing in",
-      "mentions": 2607,
-      "avgRating": 1.6,
+      "name": "Video Quality Issues",
+      "phrase": "video quality, poor quality",
+      "mentions": 2563,
+      "avgRating": 2.0,
       "trend": "RISING",
-      "prio": "MEDIUM",
-      "insight": "Users repeatedly face problems logging into the app, getting kicked off, or being prompted to sign in.",
+      "prio": "LOW",
+      "insight": "Multiple customers complain about poor video quality in various videos. Customers report consistently low video quality below their subscribed level.",
       "quotes": [
         [
-          1,
-          "this app is nonsense it doesn't allow me to sign in telling me to finish signing in but it not working",
-          "Jan 2025"
+          2,
+          "the video quality it's so badd , i hope to fix this problem",
+          "Apr 2023"
+        ],
+        [
+          2,
+          "nowadays when i play any movie using this app i am not getting a clear visual of the movie the video kinda seems distorted",
+          "Dec 2021"
+        ],
+        [
+          4,
+          "i have to exit and press the show movie i am watching just to have good quality",
+          "Jul 2023"
+        ],
+        [
+          5,
+          "some video's have bad screen quality",
+          "Jun 2020"
+        ],
+        [
+          3,
+          "the video doesn't work smoothly in my smart tv",
+          "Jul 2020"
         ],
         [
           1,
-          "this app just keep telling me to sign out and in but nothing is happening",
-          "Nov 2023"
-        ],
-        [
-          1,
-          "this app kept logging me out when ever i exit it must be fix right now",
-          "May 2024"
-        ],
-        [
-          1,
-          "the app does not allow me to login this app gets on my nerves",
-          "Aug 2020"
-        ],
-        [
-          1,
-          "i am not satisfied with this app , it says always sign in and sign out button",
-          "Apr 2022"
-        ],
-        [
-          1,
-          "i can't sign in it kicks me off the app every time please fix this",
-          "Jan 2021"
+          "video quality is very bad as well",
+          "Aug 2023"
         ]
       ]
     },
     {
       "id": "w9",
-      "quad": "Weakness",
-      "name": "App Bugs And Glitches (2)",
-      "phrase": "error, bug, error messages",
-      "mentions": 2480,
-      "avgRating": 1.9,
-      "trend": "RISING",
-      "prio": "LOW",
-      "insight": "Users frequently report encountering errors and issues that disrupt the app's functionality.",
-      "quotes": [
-        [
-          1,
-          "the app is extremely bugged",
-          "Oct 2020"
-        ],
-        [
-          3,
-          "some time error messages pop up and it kicks me out of the app",
-          "Apr 2025"
-        ],
-        [
-          5,
-          "many times this app contains bugs and glitches",
-          "Apr 2023"
-        ],
-        [
-          1,
-          "everytime there is a new problem with this app",
-          "Jan 2022"
-        ],
-        [
-          2,
-          "i never had these kinds of problems in any app before",
-          "Dec 2020"
-        ],
-        [
-          1,
-          "this app keep saying that something is wrong",
-          "Feb 2020"
-        ]
-      ]
-    },
-    {
-      "id": "w10",
       "quad": "Weakness",
       "name": "Streaming Issues",
       "phrase": "screen is black, app crashes, hangs at launch, loading issues",
@@ -1910,50 +1824,7 @@
       ]
     },
     {
-      "id": "w11",
-      "quad": "Weakness",
-      "name": "Video Quality Issues",
-      "phrase": "video quality, poor quality",
-      "mentions": 2195,
-      "avgRating": 2.0,
-      "trend": "RISING",
-      "prio": "LOW",
-      "insight": "Multiple customers complain about poor video quality in various videos.",
-      "quotes": [
-        [
-          2,
-          "video quality is very bad",
-          "Jul 2020"
-        ],
-        [
-          5,
-          "some video's have bad screen quality",
-          "Jun 2020"
-        ],
-        [
-          1,
-          "video quality is not good",
-          "Dec 2023"
-        ],
-        [
-          2,
-          "video quality is very poor",
-          "Oct 2026"
-        ],
-        [
-          3,
-          "video quality is soo poor",
-          "Feb 2024"
-        ],
-        [
-          1,
-          "my video quality is horrible",
-          "Oct 2023"
-        ]
-      ]
-    },
-    {
-      "id": "w12",
+      "id": "w10",
       "quad": "Weakness",
       "name": "App Uninstallation Issues",
       "phrase": "can't uninstall app",
@@ -1994,29 +1865,72 @@
           "Feb 2022"
         ]
       ]
+    },
+    {
+      "id": "w11",
+      "quad": "Weakness",
+      "name": "Continue Watching Issues",
+      "phrase": "recently viewed shows reset, series disappear from continue watching",
+      "mentions": 1731,
+      "avgRating": 2.2,
+      "trend": "STABLE",
+      "prio": "LOW",
+      "insight": "Users report shows disappearing and reappearing in their \"Continue Watching\" list.",
+      "quotes": [
+        [
+          3,
+          "does not track watched series anymore",
+          "Aug 2020"
+        ],
+        [
+          1,
+          "i'm annoyed because many of my shows that i've currently watching random disappear and then reappear in my current watching list",
+          "Jul 2022"
+        ],
+        [
+          2,
+          "what happened to continue watching, the shows i was watching are now gone",
+          "Mar 2025"
+        ],
+        [
+          1,
+          "why is it taking all of my continue watching away?",
+          "Aug 2021"
+        ],
+        [
+          5,
+          "i rewatch series, but all the episodes i watched previously are still shown as watched",
+          "Nov 2020"
+        ],
+        [
+          3,
+          "why can't i remove shows from my \"continue watching\" anymore?",
+          "Apr 2020"
+        ]
+      ]
     }
   ],
   "summary": {
     "Strength": {
       "topic_name": "User Interface",
-      "mentions": 7984,
+      "mentions": 8484,
       "trend": "STABLE",
-      "insight": "Reviews mention user interface.",
-      "avg_rating": 4.26
+      "insight": "Reviews mention user interface. Clean, intuitive, and easy-to-navigate design praised by customers.",
+      "avg_rating": 4.25
     },
     "Weakness": {
       "topic_name": "App Bugs And Glitches",
-      "mentions": 13635,
+      "mentions": 15619,
       "trend": "RISING",
-      "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them.",
-      "avg_rating": 1.82
+      "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them. Users frequently report encountering errors and issues that disrupt the app's functionality.",
+      "avg_rating": 1.83
     },
     "Opportunity": {
-      "topic_name": "Original Content",
-      "mentions": 2236,
-      "trend": "FALLING",
-      "insight": "Reviews mention original content.",
-      "avg_rating": 3.24
+      "topic_name": "Limited Movie Selection",
+      "mentions": 2941,
+      "trend": "RISING",
+      "insight": "Customers request more movie options to enhance their viewing experience. Users complain about a lack of new and diverse movies. Users complain about missing specific movies and limited availability.",
+      "avg_rating": 3.44
     },
     "Threat": {
       "topic_name": "Subpar Original Content",
@@ -2029,6 +1943,22 @@
   "momentum": {
     "rising": [
       {
+        "swot": "Threat",
+        "topic_name": "High Subscription Costs",
+        "mentions": 48,
+        "change_pp": 7.09,
+        "trend": "RISING",
+        "insight": "Customers find the monthly subscription price to be excessively high. Customers find the subscription costs exceed the perceived value."
+      },
+      {
+        "swot": "Opportunity",
+        "topic_name": "Limited Movie Selection",
+        "mentions": 63,
+        "change_pp": 5.42,
+        "trend": "RISING",
+        "insight": "Customers request more movie options to enhance their viewing experience. Users complain about a lack of new and diverse movies. Users complain about missing specific movies and limited availability."
+      },
+      {
         "swot": "Strength",
         "topic_name": "Great Movie Experiences",
         "mentions": 144,
@@ -2037,36 +1967,20 @@
         "insight": "Customers repeatedly praise movies they find consistently enjoyable and inspiring."
       },
       {
-        "swot": "Opportunity",
-        "topic_name": "Limited Movie Selection (2)",
-        "mentions": 27,
-        "change_pp": 4.25,
+        "swot": "Weakness",
+        "topic_name": "App Bugs And Glitches",
+        "mentions": 64,
+        "change_pp": 3.61,
         "trend": "RISING",
-        "insight": "Users complain about a lack of new and diverse movies."
-      },
-      {
-        "swot": "Threat",
-        "topic_name": "High Subscription Costs",
-        "mentions": 32,
-        "change_pp": 3.62,
-        "trend": "RISING",
-        "insight": "Customers find the monthly subscription price to be excessively high."
-      },
-      {
-        "swot": "Threat",
-        "topic_name": "Expensive Subscription",
-        "mentions": 16,
-        "change_pp": 2.92,
-        "trend": "RISING",
-        "insight": "Customers find the subscription costs exceed the perceived value."
+        "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them. Users frequently report encountering errors and issues that disrupt the app's functionality."
       },
       {
         "swot": "Threat",
         "topic_name": "Subscription Issues",
-        "mentions": 11,
-        "change_pp": 2.55,
+        "mentions": 18,
+        "change_pp": 2.9,
         "trend": "RISING",
-        "insight": "Users struggle to cancel memberships and face charges after cancellation."
+        "insight": "Users struggle to cancel memberships and face charges after cancellation. Customers complain about high subscription costs and frequent log-out issues despite paying for premium access."
       },
       {
         "swot": "Strength",
@@ -2078,11 +1992,11 @@
       },
       {
         "swot": "Weakness",
-        "topic_name": "App Bugs And Glitches",
-        "mentions": 54,
-        "change_pp": 1.97,
+        "topic_name": "Login Issues",
+        "mentions": 25,
+        "change_pp": 2.1,
         "trend": "RISING",
-        "insight": "Users report ongoing issues and bugs within the Netflix app despite multiple attempts to resolve them."
+        "insight": "Customers struggle to sign in or create accounts, often receiving error messages. Users repeatedly face problems logging into the app, getting kicked off, or being prompted to sign in."
       },
       {
         "swot": "Opportunity",
@@ -2093,28 +2007,12 @@
         "insight": "Users request full seasons of shows instead of incomplete sets."
       },
       {
-        "swot": "Opportunity",
-        "topic_name": "Limited Movie Selection",
-        "mentions": 34,
-        "change_pp": 1.89,
-        "trend": "RISING",
-        "insight": "Customers request more movie options to enhance their viewing experience."
-      },
-      {
         "swot": "Threat",
         "topic_name": "Wasted Money And Time",
         "mentions": 12,
         "change_pp": 1.84,
         "trend": "RISING",
         "insight": "Customers complain about spending money and time on products or services that offer no value."
-      },
-      {
-        "swot": "Weakness",
-        "topic_name": "Video Quality Issues",
-        "mentions": 14,
-        "change_pp": 1.82,
-        "trend": "RISING",
-        "insight": "Multiple customers complain about poor video quality in various videos."
       },
       {
         "swot": "Threat",
@@ -2133,14 +2031,6 @@
         "insight": "Users struggle to share subscriptions within families due to policy changes and account restrictions."
       },
       {
-        "swot": "Weakness",
-        "topic_name": "Login Issues (2)",
-        "mentions": 11,
-        "change_pp": 1.69,
-        "trend": "RISING",
-        "insight": "Users repeatedly face problems logging into the app, getting kicked off, or being prompted to sign in."
-      },
-      {
         "swot": "Threat",
         "topic_name": "Payment Security Concerns",
         "mentions": 4,
@@ -2149,20 +2039,20 @@
         "insight": "Customers express worry over unauthorized charges and saved bank details."
       },
       {
+        "swot": "Weakness",
+        "topic_name": "Video Quality Issues",
+        "mentions": 15,
+        "change_pp": 1.46,
+        "trend": "RISING",
+        "insight": "Multiple customers complain about poor video quality in various videos. Customers report consistently low video quality below their subscribed level."
+      },
+      {
         "swot": "Opportunity",
         "topic_name": "Show Recommendations",
         "mentions": 6,
         "change_pp": 1.3,
         "trend": "RISING",
         "insight": "Users request personalized show recommendations and easier access to watched content."
-      },
-      {
-        "swot": "Weakness",
-        "topic_name": "App Bugs And Glitches (2)",
-        "mentions": 10,
-        "change_pp": 1.24,
-        "trend": "RISING",
-        "insight": "Users frequently report encountering errors and issues that disrupt the app's functionality."
       },
       {
         "swot": "Weakness",
@@ -2190,19 +2080,19 @@
       },
       {
         "swot": "Opportunity",
-        "topic_name": "Limited Anime Selection",
-        "mentions": 7,
-        "change_pp": 1.08,
-        "trend": "RISING",
-        "insight": "Users request more anime and recent releases to be available on Netflix."
-      },
-      {
-        "swot": "Opportunity",
         "topic_name": "Season Requests",
         "mentions": 11,
         "change_pp": 1.08,
         "trend": "RISING",
         "insight": "Customers frequently ask for a second season, expressing frustration with long waits and disappointment in single-season shows."
+      },
+      {
+        "swot": "Opportunity",
+        "topic_name": "Limited Anime Selection",
+        "mentions": 7,
+        "change_pp": 1.08,
+        "trend": "RISING",
+        "insight": "Users request more anime and recent releases to be available on Netflix."
       },
       {
         "swot": "Threat",
